@@ -2,3 +2,4 @@
 10 Aralık: Git ile ekip çalışması semineri
 17 Aralık: Dönem sonu buluşması
 24 Aralık: Yeni yıl öncesi buluşması
+27 Aralık: Kulüp sunucusunda yedekleme uygulaması
