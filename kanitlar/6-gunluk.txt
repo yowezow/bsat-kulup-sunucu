@@ -1,0 +1,10 @@
+Dec 20 04:42:52 yowezow systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 04:42:52 yowezow systemd[1]: nginx.service: Deactivated successfully.
+Dec 20 04:42:52 yowezow systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 04:42:52 yowezow systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 04:42:52 yowezow systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+127.0.0.1 - - [20/Dec/2026:05:19:29 +0300] "GET / HTTP/1.1" 200 409 "-" "curl/8.18.0"
+::1 - - [20/Dec/2026:05:19:29 +0300] "GET / HTTP/1.1" 200 409 "-" "curl/8.18.0"
+192.168.252.2 - - [20/Dec/2026:05:19:29 +0300] "GET / HTTP/1.1" 200 409 "-" "curl/8.18.0"
+192.168.252.2 - - [20/Dec/2026:05:20:23 +0300] "GET / HTTP/1.1" 200 471 "-" "curl/8.18.0"
+192.168.252.2 - - [20/Dec/2026:05:20:23 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
